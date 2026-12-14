@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: ClassicBank
+## Notes: Lightweight standalone addon that restores Classic-style separate bank bag windows.
+## Author: Ethan
+## Version: 0.1.0
+## SavedVariablesPerCharacter: ClassicBankDB
+
+lib\BankAPI.lua
+lib\SlotButton.lua
+lib\BagWindow.lua
+lib\MainBankFrame.lua
+ClassicBank.lua
