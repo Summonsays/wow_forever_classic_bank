@@ -3,6 +3,7 @@
 ## Notes: Lightweight standalone addon that restores Classic-style separate bank bag windows.
 ## Author: Ethan
 ## Version: 0.1.0
+## IconTexture: Interface\Icons\INV_Misc_Bag_Soulbag
 ## SavedVariablesPerCharacter: ClassicBankDB
 
 lib\BankAPI.lua
